@@ -1,0 +1,1130 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  min-height: 100vh;
+  display: flex;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+.qontainer {
+  min-height: 100vh;
+  width: auto;
+}
+
+#Toggle-mode {
+  padding: 10px;
+  border: none;
+  background-color: orangered;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+  box-shadow: 0 0 10px black;
+}
+
+#Toggle-mode:hover {
+  background: white;
+  padding: 10px;
+  color: orangered;
+  box-shadow: 0 0 10px orangered;
+}
+
+#modeToggle {
+  padding: 10px;
+  border: none;
+  background-color: orangered;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+  box-shadow: 0 0 10px black;
+}
+
+#modeToggle:hover {
+  background: white;
+  padding: 10px;
+  color: orangered;
+  box-shadow: 0 0 10px orangered;
+}
+
+.sidebar {
+  width: 30px;
+  height: 100vh;
+  background-color: orangered;
+  overflow: hidden;
+  border-right: none;
+  transition: 0.3s ease;
+  padding: 5px 0;
+  position: fixed;
+  top: 0;
+  z-index: 50;
+}
+
+.sidebar:hover {
+  width: 200px;
+}
+
+/* .item-icon {
+    margin-bottom: 3.5rem;
+} */
+
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  row-gap: 2.5rem;
+}
+
+li {
+  padding: 7px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+li:hover {
+  background-color: rgba(0, 0, 0, 0.151);
+}
+
+.nav-tombol {
+  display: flex;
+  gap: 10px;
+  color: white;
+  text-decoration: none;
+  transition: 0.3s ease;
+} 
+
+.hero-section {
+  font-size: 60px;
+  background-color: rgba(240, 248, 255, 0.534);
+  padding: 260px 0;
+  text-align: center;
+  height: 215px;
+  /* width: 100vh; */
+}
+
+.hero-section h1 {
+  font-family: "Noto Sans", sans-serif;
+  background-image: url(/images/a.jpg);
+  background-size: cover;
+  background-clip: text;
+  color: transparent;
+  animation: animate 20s linear infinite;
+}
+
+@keyframes animate {
+  to {
+    background-position-x: -500px;
+  }
+}
+
+.Tentang-saya .container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2em;
+  padding: 30px;
+  margin: 30px;
+  background: white;
+}
+
+.saya-daffa {
+  padding: 100px 0;
+}
+
+.saya-daffa h3 {
+  font-size: 42px;
+  padding-bottom: 6px;
+}
+
+.saya-daffa h1 {
+  font-size: 40px;
+  font-weight: 500;
+  padding-bottom: 16px;
+}
+
+.saya-daffa span {
+  color: orangered;
+}
+
+.saya-daffa p {
+  font-size: 18px;
+  color: #6e6e73;
+  padding-bottom: 30px;
+}
+
+.btn-primary {
+  padding: 12px;
+  border-radius: 12px;
+  background-color: orangered;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+  border: 1px solid black;
+  box-shadow: 0 0 20px;
+}
+
+.btn-primary:hover {
+  background-color: rgba(240, 248, 255, 0.534);
+  padding: 15px;
+  color: black;
+}
+
+.hero-img img {
+  margin: 30px 30px;
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow: 0 0 25px orangered;
+}
+
+.About .container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2em;
+  /* padding: 30px; */
+  padding: 100px 0;
+  margin: 30px;
+  background: white;
+}
+
+.About-daffa h2 {
+  font-size: 42px;
+  padding-bottom: 6px;
+}
+
+.About-daffa span {
+  color: orangered;
+}
+
+.About-daffa h3 {
+  font-size: 40px;
+  font-weight: 500;
+  padding-bottom: 16px;
+}
+
+.About-daffa p {
+  font-size: 18px;
+  color: #6e6e73;
+  padding-bottom: 30px;
+}
+
+.hero-images img {
+  margin: 30px 30px;
+  width: 250px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow: 0 0 25px orangered;
+}
+
+/* card */
+
+.card {
+  width: 300px;
+  height: 550px;
+  background-color: #f4f4f4;
+  border-radius: 8px;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  margin: 25px;
+  text-align: left;
+}
+
+.card:hover {
+  transform: translateY(-20px);
+  box-shadow: 0 0 24px orangered;
+}
+
+.card h2 {
+  font-size: 20px;
+  margin-top: 28px;
+  margin-bottom: 16px;
+}
+
+.card p {
+  font-size: 16px;
+  color: #6e6e73;
+  margin-bottom: 28px;
+}
+
+.dapa {
+  padding: 20px;
+  justify-content: center;
+}
+
+.naisa {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  /* overflow: hidden; */
+  border-radius: 8px;
+}
+
+.style {
+  font-size: 12px;
+  font-weight: bold;
+  padding: 6px;
+  background-color: rgba(128, 128, 128, 0.253);
+  color: white;
+  border-radius: 8px;
+  margin-right: 6px;
+  color: blue;
+}
+.link {
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+#proyek {
+  display: flex;
+  justify-content: center;
+  /* margin: 90px; */
+  gap: 10px;
+}
+
+.dacil {
+  text-align: center;
+  font-size: 42px;
+  margin-top: 120px;
+  margin-bottom: 5rem;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.dacil span {
+  color: orangered;
+}
+
+.dacil:hover {
+  color: white;
+  text-shadow: 0 4px 24px black;
+  transform: scale(1.1);
+}
+
+/* my projects */
+
+.projectss-daffa {
+    display: flex;
+    justify-content: center;
+    gap: 10rem;
+    padding: 100px 0;
+}
+
+.carddd-banget {
+    position: relative; 
+    width: 300px;
+    height: 350px;
+    overflow: hidden;
+    box-shadow: 0 0 24px black;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.carddd-banget img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s ease;
+}
+
+.intro {
+    position: absolute;
+    bottom: -100%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.616);
+    color: white;
+    padding: 40px ;
+    box-sizing: border-box;
+    transition: 0.5s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.intro h1 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.intro p {
+    font-size: 14px;
+    margin-bottom: 2rem;
+    /* opacity: 0; */
+    transition: 0.5s ease;
+}
+
+.carddd-banget:hover img {
+    transform: scale(1.1);
+}
+
+.carddd-banget:hover .intro {
+    bottom: 0;
+}
+
+/* .carddd-banget:hover .intro p {
+    opacity: 1;
+} */
+
+.link-btn-1 {
+    font-size: 15px;
+    font-weight: bold;
+    color: white;
+    background: orangered;
+    padding: 5px;
+    border-radius: 15px;
+    text-align: center;
+    width: 100px;
+    text-decoration: none;
+    margin-bottom: 40px;
+    transition: 0.5s;
+    margin-bottom: 10px;
+}
+
+.link-btn-1:hover {
+    color: orangered;
+    background: white;
+}
+
+.link-btn-2 {
+    font-size: 15px;
+    font-weight: bold;
+    color: white;
+    background: orangered;
+    padding: 5px;
+    border-radius: 15px;
+    text-align: center;
+    width: 100px;
+    text-decoration: none;
+    margin-bottom: 40px;
+    transition: 0.5s;
+}
+
+.link-btn-2:hover {
+    color: orangered;
+    background: white;
+}
+
+.link-btn-3 {
+    font-size: 15px;
+    font-weight: bold;
+    color: white;
+    background: orangered;
+    padding: 5px;
+    border-radius: 15px;
+    text-align: center;
+    width: 100px;
+    text-decoration: none;
+    margin-bottom: 40px;
+    transition: 0.5s;
+    margin-bottom: 10px;
+}
+
+.link-btn-3:hover {
+    color: orangered;
+    background: white;
+}
+
+.link-btn-4 {
+    font-size: 15px;
+    font-weight: bold;
+    color: white;
+    background: orangered;
+    padding: 5px;
+    border-radius: 15px;
+    text-align: center;
+    width: 100px;
+    text-decoration: none;
+    margin-bottom: 40px;
+    transition: 0.5s;
+    margin-bottom: 10px;
+}
+
+.link-btn-4:hover {
+    color: orangered;
+    background: white;
+}
+
+.link-btn-5 {
+    font-size: 15px;
+    font-weight: bold;
+    color: white;
+    background: orangered;
+    padding: 5px;
+    border-radius: 15px;
+    text-align: center;
+    width: 100px;
+    text-decoration: none;
+    margin-bottom: 40px;
+    transition: 0.5s;
+}
+
+.link-btn-5:hover {
+    color: orangered;
+    background: white;
+}
+
+/* what i'm doing */
+
+.features-section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 42px;
+  font-weight: 600;
+  /* color: #5a3ec8; */
+  margin-bottom: 5rem;
+  transition: 0.3s ease;
+}
+
+.section-title span {
+  color: orangered;
+}
+
+.section-title:hover {
+  color: white;
+  text-shadow: 0 4px 24px black;
+  transform: scale(1.1);
+}
+
+.features-section p {
+  color: #666;
+  /* font-size: 18px; */
+  margin-bottom: 50px;
+}
+
+.features-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  /* flex-wrap: wrap; */
+}
+
+.features {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 45px 30px;
+  width: 450px;
+  height: 200px;
+  text-align: center;
+  box-shadow: 0 5px 15px black;
+  transition: 0.5s ease;
+  /* border: 1px solid #eee; */
+}
+
+.features i {
+  font-size: 50px;
+  color: black;
+  margin-bottom: 20px;
+  transition: 0.3s ease;
+}
+
+.features h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: black;
+  margin-bottom: 15px;
+  transition: 0.5s ease;
+}
+
+.features:hover h2 {
+  color: orangered;
+  /* transform: scale(1.1); */
+}
+
+.features p {
+  font-size: 16px;
+  color: #666;
+}
+
+.features:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 24px orangered;
+  /* rgba(90, 62, 200, 0.3) */
+  /* border-color: #5a3ec8; */
+}
+
+.features:hover i {
+  color: orangered;
+  /* transform: scale(1.15); */
+}
+
+/* my skills */
+
+.skill {
+  text-align: center;
+  font-size: 42px;
+  margin-top: 120px;
+  margin-bottom: 5rem;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+.skill span {
+  color: orangered;
+}
+
+.skill:hover {
+  color: white;
+  text-shadow: 0 4px 24px black;
+  transform: scale(1.1);
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 kotak per baris */
+  gap: 30px; /* jarak antar kotak */
+  padding: 20px 40px;
+  justify-items: center;
+}
+
+.skill-card {
+  width: 300px;
+  /* min-height: 230px; */
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 40px 25px;
+  text-align: center;
+  box-shadow: 0 5px 15px black;
+  transition: 0.5s ease;
+}
+
+.skill-card i {
+  font-size: 60px;
+  color: orangered;
+  margin-bottom: 20px;
+  transition: 0.5s ease;
+}
+
+.skill-card p {
+  font-size: 15px;
+  margin-top: 20px;
+  color: #666;
+  transition: 0.5s ease;
+}
+
+.skill-card:hover p {
+  color: white;
+}
+
+.skill-card:hover {
+  /* transform: translateY(-10px); */
+  /* box-shadow: 0 15px 25px rgba(0,0,0,0.25); */
+  background: orangered;
+}
+
+.skill-card:hover i {
+  color: white;
+  transform: scale(1.1);
+}
+
+@media (max-width: 900px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .skills-grid {
+    grid-template-columns: 1fr; 
+  }
+}
+
+.about-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 90%;
+  margin: 70px auto;
+  /* gap: 40px; */
+  padding: 20px 0;
+}
+
+.about-right {
+  width: 40%;
+}
+
+.skill-box {
+  margin-bottom: 25px;
+}
+
+.skill-title {
+  font-weight: bold;
+}
+
+.skill-value {
+  float: right;
+  font-weight: bold;
+  color: orangered;
+}
+
+.skill-bar {
+  width: 100%;
+  height: 8px;
+  background: #e6e6e6;
+  border-radius: 10px;
+  margin-top: 6px;
+  overflow: hidden;
+}
+
+.skill-fill {
+  height: 8px;
+  background: orangered;
+  border-radius: 10px;
+  transition: width 1s ease;
+}
+
+/* berwarnaaaa */
+
+/* .galery {
+  text-align: center;
+  margin-bottom: 7rem;
+}
+
+.skill {
+  font-size: 42px;
+  font-weight: 600;
+  margin-bottom: 5rem;
+  transition: 0.3s ease;
+}
+
+.skill span {
+    color: orangered;
+}
+
+.skill:hover {
+  color: white;
+  text-shadow: 0 4px 24px black;
+  transform: scale(1.1);
+}
+
+.foto {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.foto img{
+  width: 150px;
+  padding: 40px;
+  height: 100% auto;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid white;
+  box-shadow: 3px 3px 10px black;
+  transition: 0.3s ease;
+  
+}
+
+.foto img:hover {
+  background-color: rgba(255, 68, 0, 0.849);
+  transform: translateY(-20px);
+  box-shadow: 0 0 24px orangered;
+  color: orangered; 
+} */
+
+.main-footer {
+  padding: 15px 0;
+  text-align: center;
+  font-size: 14px;
+  background-color: #f4f4f4;
+  margin-top: 7rem;
+}
+
+/* kontak */
+
+.Kontak {
+  /* width: 100%; */
+  /* padding: 5rem 0; */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin: 5rem;
+}
+
+.contact-container {
+  /* height: 100vh; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4rem;
+    width: 100%;
+    max-width: 1100px; */
+}
+
+.contact-left {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 20px;
+}
+
+.contact-left-title h2 {
+  font-weight: 600;
+  color: orangered;
+  font-size: 42px;
+  margin-bottom: 5px;
+}
+
+.contact-left-title hr {
+  border: none;
+  width: 120px;
+  height: 5px;
+  background-color: orangered;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.contact-inputs {
+  width: 400px;
+  height: 50px;
+  border: none;
+  outline: none;
+  padding-left: 25px;
+  font-weight: 500;
+  color: orangered;
+  background-color: #f4f4f4;
+  border-radius: 50px;
+}
+
+.contact-left textarea {
+  height: 140px;
+  padding-top: 15px;
+  border-radius: 20px;
+}
+
+.contact-inputs:focus {
+  border: 1px solid orangered;
+}
+
+.contact-inputs::placeholder {
+  color: #9a9a9a;
+}
+
+.contact-left button {
+  display: flex;
+  align-items: center;
+  padding: 15px 30px;
+  font-size: 16px;
+  color: #fff;
+  gap: 10px;
+  border: none;
+  border-radius: 50px;
+  background: orangered;
+  cursor: pointer;
+}
+
+.contact-left button i {
+  height: 15px;
+}
+
+.Kontakk {
+  padding: 100px 0;
+}
+
+.Kontakk .icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  position: relative;
+  z-index: 100;
+  margin: 0 20px;
+  transition: all 0.5s ease;
+}
+
+.Kontakk .icon span {
+  /* position: relative; */
+  /* text-align: center; */
+  width: 60px;
+  height: 60px;
+  display: block;
+  background-color: white;
+  border-radius: 50%;
+  box-shadow: 0 10px 10px black;
+}
+
+.Kontakk .icon span i {
+  font-size: 26px;
+  line-height: 60px;
+  color: black;
+}
+
+.Kontakk .icon:hover span i {
+  color: white;
+}
+
+.Kontakk .icon .tooltip {
+  background-color: orangered;
+  box-shadow: 0 0 10px black;
+  /* color: white; */
+  font-size: 15px;
+  padding: 10px 20px;
+  border-radius: 25px;
+  position: absolute;
+  top: 0;
+  opacity: 0;
+  /* pointer-events: none; */
+}
+
+.Kontakk .icon:hover .tooltip {
+  top: -60px;
+  opacity: 1;
+  /* pointer-events: none; */
+}
+
+.Kontakk .github:hover span,
+.Kontakk .github:hover .tooltip,
+.Kontakk .github:hover div {
+  background-color: rgba(0, 0, 0, 0.562);
+  color: white;
+}
+
+.Kontakk .instagram:hover span,
+.Kontakk .instagram:hover .tooltip,
+.Kontakk .instagram:hover div {
+  background: linear-gradient(blueviolet, rgb(255, 0, 140), red, yellow);
+  color: white;
+}
+
+.Kontakk .youtube:hover span,
+.Kontakk .youtube:hover .tooltip,
+.Kontakk .youtube:hover div {
+  background-color: red;
+  color: white;
+}
+
+.Kontakk .tiktok:hover span,
+.Kontakk .tiktok:hover .tooltip,
+.Kontakk .tiktok:hover div {
+  background-color: black;
+  color: white;
+}
+
+.Kontakk .figma:hover span,
+.Kontakk .figma:hover .tooltip,
+.Kontakk .figma:hover div {
+  background-color: gray;
+  color: white;
+}
+
+body.dark {
+  background: #23272f;
+  color: #ededed;
+}
+
+body.dark .section-title span {
+    text-shadow: 0 0 5px white;
+}
+
+body.dark .section-title:hover {
+    color: black;
+    text-shadow: 0 0 5px white;
+}
+
+body.dark .skill span {
+     text-shadow: 0 0 5px white;
+}
+
+body.dark .skill:hover {
+    color: black;
+    text-shadow: 0 0 5px white;
+}
+
+body.dark .dacil span {
+     text-shadow: 0 0 5px white;
+}
+
+body.dark .dacil:hover {
+    color: black;
+    text-shadow: 0 0 5px white;
+}
+
+body.dark .sidebar {
+  background: #1e1f23;
+}
+
+body.dark .hero-section {
+  background: #1e1f23;
+  color: #ededed;
+}
+
+/* Tentang saya + About Me */
+body.dark .Tentang-saya .container,
+body.dark .About .container {
+  background: #1e1f23;
+  color: #ededed;
+}
+
+body.dark .saya-daffa p,
+body.dark .About-daffa p {
+  color: #bfc3c8;
+}
+
+/* What I'm Doing Section */
+body.dark .features-section {
+  background: #23272f;
+}
+
+body.dark .features {
+  background: #1e1f23;
+  color: #ededed;
+  transition: 0.5s ease;
+  box-shadow: 0 0 24px white;
+}
+
+body.dark .features:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 24px orangered;
+}
+
+body.dark .features i {
+  color: white;
+}
+
+body.dark .features:hover i {
+  color: orangered;
+}
+
+body.dark .features h2 {
+  color: white;
+}
+
+body.dark .features:hover h2 {
+  color: orangered;
+}
+
+body.dark .features p {
+  color: #c6c6c6;
+}
+
+/* My Skills */
+
+body.dark .skill-card {
+  background: #1f1f1f;
+  color: white;
+  box-shadow: 0 5px 15px white;
+}
+
+body.dark .skill-card i {
+  color: orangered;
+}
+
+body.dark .skill-card:hover p {
+  color: white;
+}
+
+body.dark .skill-card:hover {
+  background: orangered;
+}
+
+body.dark .skill-card:hover i {
+  color: white;
+  transform: scale(1.1);
+}
+
+/* Project Cards */
+
+body.dark .card {
+  background: #1e1f23;
+  color: #ededed;
+}
+
+body.dark .card p {
+  color: #c6c6c6;
+}
+
+body.dark .Kontak .icon span {
+  background-color: #1e1f23;
+  box-shadow: 0 0 10px white;
+}
+
+/* kontak */
+
+body.dark .Kontakk .github:hover span,
+.Kontakk .github:hover .tooltip,
+.Kontakk .github:hover div {
+  background: rgb(179, 179, 179);
+  color: white;
+}
+
+body.dark .Kontakk .youtube:hover span,
+.Kontakk .youtube:hover .tooltip,
+.Kontakk .youtube:hover div {
+  background-color: red;
+  color: white;
+}
+
+body.dark .Kontakk .tiktok:hover span,
+.Kontakk .tiktok:hover .tooltip,
+.Kontakk .tiktok:hover div {
+  background-color: white;
+  color: black;
+}
+
+body.dark .Kontakk .figma:hover span,
+.Kontakk .figma:hover .tooltip,
+.Kontakk .figma:hover div {
+  background-color: gray;
+  color: white;
+}
+
+body.dark .Kontakk .icon span i {
+    color: white;
+}
+
+body.dark .Kontakk .icon:hover span i {
+    color: black;
+}
+
+body.dark .contact-inputs {
+    background: rgba(0, 0, 0, 0.459);
+    box-shadow: 0 0 10px white;
+}
+
+body.dark .Kontak .tooltip  {
+  background: orangered;
+  color: white;
+}
+
+/* Footer */
+body.dark .main-footer {
+  background: #1e1f23;
+  color: #ededed;
+}
+
+.hero-section,
+.Tentang-saya,
+.Tentang-saya .container,
+.About,
+.About .container,
+.features-section,
+.galery {
+  background: transparent !important;
+}
